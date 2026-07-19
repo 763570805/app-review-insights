@@ -1,0 +1,34 @@
+# Environment secrets
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Auto-generated data caches
+data_cache/
+
+# Virtual environment
+.venv/
+
+# Jupyter notebooks (may contain secrets)
+*.ipynb
+
+# Logs
+*.log
